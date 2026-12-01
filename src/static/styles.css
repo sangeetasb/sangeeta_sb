@@ -96,13 +96,50 @@ section h3 {
 .participants-list {
   display: grid;
   gap: 6px;
-  padding-left: 20px;
+  padding: 0;
+  list-style: none;
   color: #454b5e;
   overflow-wrap: anywhere;
 }
 
-.participants-list li::marker {
-  color: #3949ab;
+.participant-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.unregister-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 6px;
+  color: #9b2c3b;
+  background-color: transparent;
+}
+
+.unregister-button:hover {
+  color: #fff;
+  background-color: #b83245;
+}
+
+.unregister-button:focus-visible {
+  outline: 2px solid #3949ab;
+  outline-offset: 2px;
+}
+
+.unregister-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.delete-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
 }
 
 .participants-list .no-participants {
